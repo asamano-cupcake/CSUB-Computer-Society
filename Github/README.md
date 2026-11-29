@@ -17,16 +17,6 @@ By the end of the event, students had worked on their own GitHub pages as person
 - Building a personal GitHub portfolio page
 - Presenting projects and collaborating through a shared workflow
 
-Example commands demonstrated during the workshop included:
-
-```bash
-git clone <repository-url>
-git status
-git switch -c <branch-name>
-git add <file>
-git commit -m "Describe the change"
-git push -u origin <branch-name>
-```
 
 ## How Codex and GitHub work together
 
